@@ -1,6 +1,8 @@
-# API
+# API (first version)
 
-The complete public interface of the five Soroban contracts that make up Agama on Stellar, taken from the deployed source rather than written alongside it. For the reasoning behind these entry points, which guard exists because of which failure, read [Soroban Contracts](/stellar/contracts). For the live addresses, read [Deployments](/stellar/deployments). The source is at [github.com/agamafinance/agama-soroban](https://github.com/agamafinance/agama-soroban).
+> **This page describes the first version of Agama, on testnet, with sagUSD and six credit vaults.** It is kept for reference and is no longer developed. The current system is in the [Overview](/overview).
+
+The complete public interface of the five Soroban contracts that make up Agama on Stellar, taken from the deployed source rather than written alongside it. For the reasoning behind these entry points, which guard exists because of which failure, read [Soroban Contracts](/archive/stellar/contracts). For the live addresses, read [Deployments](/archive/stellar/deployments). The source is at [github.com/agamafinance/agama-soroban](https://github.com/agamafinance/agama-soroban).
 
 ## How to read this page
 

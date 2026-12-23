@@ -1,4 +1,6 @@
-# Oracle Design
+# Oracle Design (first version)
+
+> **This page describes the first version of Agama, on testnet, with sagUSD and six credit vaults.** It is kept for reference and is no longer developed. The current system is in the [Overview](/overview).
 
 The Oracle Adapter is the single source of truth for NAV data, bridging three feed types with unified validation. Each feed has its own trust model and its own staleness and deviation guards, because a government bond price and an off-chain credit report do not deserve the same treatment.
 

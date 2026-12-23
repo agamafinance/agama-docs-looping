@@ -1,4 +1,6 @@
-# End-to-End Flow
+# End-to-End Flow (first version)
+
+> **This page describes the first version of Agama, on testnet, with sagUSD and six credit vaults.** It is kept for reference and is no longer developed. The current system is in the [Overview](/overview).
 
 One pass through the protocol, from cash to a yield-bearing position and back out. Each step carries a tag saying whether it is live today or funded by the SCF grant.
 
@@ -8,7 +10,7 @@ One pass through the protocol, from cash to a yield-bearing position and back ou
 
 *(funded by this grant: CCTP bridge and SEP-24 anchor integration)*
 
-USDC reaches Stellar from a Stellar wallet, from another chain over [CCTP](/stellar/integrations) at Stellar domain 27, or from physical cash through a MoneyGram SEP-24 anchor.
+USDC reaches Stellar from a Stellar wallet, from another chain over [CCTP](/archive/stellar/integrations) at Stellar domain 27, or from physical cash through a MoneyGram SEP-24 anchor.
 
 ## 2. Deposit
 
@@ -26,13 +28,13 @@ USDC reaches Stellar from a Stellar wallet, from another chain over [CCTP](/stel
 
 *(funded by this grant)*
 
-`allocate()` on the [Allocation Engine](/stellar/contracts#allocation-engine) routes capital into a whitelisted pool through a pool adapter. Every pool adapter exposes `allocate`, `deallocate`, `write_down`, `recover_surplus`, `get_exposure`, `engine` and `vault`, so the Engine stays pool-agnostic. The call reverts on a cap breach, measured on what a pool holds plus what has been written off against it and not recovered, or if it would leave free reserves below `reserve_floor_bps()` of `floor_base()`, which is net assets plus the same write-offs. All four limits are basis points, and the floor is 2500 bps on testnet. The Vault applies the floor again on its own numbers when it releases, so the limit does not depend on the Engine being the contract it claims to be.
+`allocate()` on the [Allocation Engine](/archive/stellar/contracts#allocation-engine) routes capital into a whitelisted pool through a pool adapter. Every pool adapter exposes `allocate`, `deallocate`, `write_down`, `recover_surplus`, `get_exposure`, `engine` and `vault`, so the Engine stays pool-agnostic. The call reverts on a cap breach, measured on what a pool holds plus what has been written off against it and not recovered, or if it would leave free reserves below `reserve_floor_bps()` of `floor_base()`, which is net assets plus the same write-offs. All four limits are basis points, and the floor is 2500 bps on testnet. The Vault applies the floor again on its own numbers when it releases, so the limit does not depend on the Engine being the contract it claims to be.
 
 ## 5. Earn
 
 *(funded by this grant)*
 
-The [Oracle Adapter](/security/oracle) validates NAV against per-feed staleness and deviation bounds, then `distribute_yield()` raises the sagUSD/agUSD exchange rate. No claim step, no rebase.
+The [Oracle Adapter](/archive/security/oracle) validates NAV against per-feed staleness and deviation bounds, then `distribute_yield()` raises the sagUSD/agUSD exchange rate. No claim step, no rebase.
 
 ## 6. Out
 
@@ -51,7 +53,7 @@ Liquidity is drawn in order:
 3. Etherfuse Stablebond redemption, instant and on-chain
 4. Private credit repayment, D+15 to D+90
 
-See [Threat Model](/security/threat-model) for the queue safeguards and expected wait per scenario.
+See [Threat Model](/archive/security/threat-model) for the queue safeguards and expected wait per scenario.
 
 ## 7. Or exit without queueing
 
@@ -61,6 +63,6 @@ Swap agUSD for USDC on Soroswap in a single Soroban transaction.
 
 ## What is live and what the grant builds
 
-Live on Stellar Testnet today and verifiable on [Stellar Expert](/stellar/deployments): agUSD, sagUSD and the six credit vault contracts curated with Qiro and an ABF partner. Everything else in this flow is what the grant builds.
+Live on Stellar Testnet today and verifiable on [Stellar Expert](/archive/stellar/deployments): agUSD, sagUSD and the six credit vault contracts curated with Qiro and an ABF partner. Everything else in this flow is what the grant builds.
 
 The two modules SCF named are both in step 4: the Allocation Engine and its pool adapters, Etherfuse and private credit. Step 5 is the Oracle Adapter, a separate module that values those positions.

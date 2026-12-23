@@ -1,4 +1,6 @@
-# Settlement & NAV Reconciliation
+# Settlement & NAV Reconciliation (first version)
+
+> **This page describes the first version of Agama, on testnet, with sagUSD and six credit vaults.** It is kept for reference and is no longer developed. The current system is in the [Overview](/overview).
 
 Private credit instruments settle off-chain. Repayments flow through traditional banking rails before conversion to USDC on Stellar. This is the structural bridge between real-world credit and on-chain accounting, and it is the part of the system that carries the most trust. This page states plainly how it works and what has to be trusted.
 

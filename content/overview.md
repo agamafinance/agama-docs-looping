@@ -42,7 +42,9 @@ Nothing is invested on mainnet today. The vault there holds only the team's own 
 |---|---|---|
 | Owner, a 2-of-3 multisig | change settings and caps, resume after a stop | |
 | Keeper | publish prices, propose the vault's value, invest | settle its own proposal |
-| Watchdog | recompute that value from its own sources, stop the system | move money |
-| Settler, a separate 2-of-3 multisig on mainnet | settle the proposed value | settle another number |
+| Watchdog | recompute that value on another machine, stop the system | move money |
+| Settler. On mainnet, a second 2-of-3 account with the same three signers as the owner. On testnet, the watchdog | settle the proposed value | settle another number |
+
+During the closed launch, the three mainnet signing keys are software keys on one team computer. They move to hardware wallets held by three people before deposits open.
 
 Next: [How It Works](/how-it-works).

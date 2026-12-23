@@ -6,7 +6,7 @@ Private credit is priced about once a week and cannot be sold in a second. So a 
 
 1. **Request.** Your USDC moves to the vault and is counted apart. It is not invested, and you can cancel.
 2. **Price.** The keeper proposes the value of the vault. From then on the request is frozen and can no longer be cancelled.
-3. **Check.** The watchdog recomputes the value from its own Ethereum nodes. If the two differ by more than 0.1%, it is not settled.
+3. **Check.** The watchdog, on another machine, reads Ethereum again and recomputes the value. If the two differ by more than 0.1%, it is not settled.
 4. **Settlement.** Your agUSD is created at that price.
 5. **Delivery.** The keeper sends it to your wallet, or you claim it yourself.
 
@@ -17,7 +17,7 @@ The USDC is invested after the settlement, together with the other deposits.
 It works the same way, with agUSD in and USDC out. The vault pays from the USDC it holds. If that is not enough, fund shares are sold and the USDC comes back from Ethereum first.
 
 - **There is no guaranteed delay.** With a weekly fund cycle, expect about a week, sometimes more.
-- Requests are paid oldest first, and a large one can be paid in parts.
+- We pay requests oldest first, and a large one can be paid in parts. The contract lets the settler choose the order.
 - The part that waits keeps its share of gains and losses until it is settled.
 
 **To leave at once**, sell agUSD in the [Soroswap pool](/stellar/integrations). It pays the market price, which can be below the vault's price, and only as much as the pool holds.

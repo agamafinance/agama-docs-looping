@@ -20,7 +20,7 @@ export function TopNav() {
         </Link>
 
         <nav className="ml-6 hidden md:flex items-center gap-6 text-sm text-fg-muted">
-          <a href="https://agama.fi" target="_blank" rel="noreferrer" className="hover:text-fg transition-colors">
+          <a href="https://agama.finance" target="_blank" rel="noreferrer" className="hover:text-fg transition-colors">
             Home
           </a>
           <Link href="/docs" className="text-brand transition-colors">

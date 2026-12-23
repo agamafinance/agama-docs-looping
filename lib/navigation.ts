@@ -23,52 +23,25 @@ export const navigation: NavSection[] = [
     items: [
       { title: 'Overview', href: '/overview' },
       { title: 'How It Works', href: '/how-it-works' },
+      { title: 'agUSD', href: '/agusd/overview' },
     ],
   },
   {
     title: 'Stellar',
     icon: 'cube',
     items: [
-      { title: 'End-to-End Flow', href: '/stellar/flow' },
       { title: 'Deployments', href: '/stellar/deployments' },
-      { title: 'Ecosystem Integrations', href: '/stellar/integrations' },
       { title: 'Soroban Contracts', href: '/stellar/contracts' },
-    ],
-  },
-  {
-    title: 'Protocol',
-    icon: 'cube',
-    items: [
-      { title: 'Introduction', href: '/introduction' },
-      {
-        title: 'Credit Vaults',
-        items: [{ title: 'Overview', href: '/credit-vaults/overview' }],
-      },
-      {
-        title: 'agUSD',
-        items: [{ title: 'Overview', href: '/agusd/overview' }],
-      },
-      {
-        title: 'sagUSD',
-        items: [{ title: 'Overview', href: '/sagusd/overview' }],
-      },
+      { title: 'Ecosystem Integrations', href: '/stellar/integrations' },
     ],
   },
   {
     title: 'Security',
     icon: 'shield',
     items: [
-      { title: 'Settlement & NAV', href: '/security/settlement' },
-      { title: 'Oracle Design', href: '/security/oracle' },
-      { title: 'Threat Model', href: '/security/threat-model' },
       { title: 'Audit Status', href: '/security/audit' },
-    ],
-  },
-  {
-    title: 'Developers',
-    icon: 'code',
-    items: [
-      { title: 'API', href: '/api' },
+      { title: 'Prices and Valuation', href: '/security/valuation' },
+      { title: 'Threat Model', href: '/security/threat-model' },
     ],
   },
   {
@@ -77,6 +50,7 @@ export const navigation: NavSection[] = [
     items: [
       { title: 'FAQ', href: '/faq' },
       { title: 'Risks', href: '/risks' },
+      { title: 'First Version (archive)', href: '/archive/overview' },
     ],
   },
 ];

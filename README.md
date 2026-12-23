@@ -1,6 +1,6 @@
 # Agama Protocol Documentation
 
-Documentation site for the [Agama Protocol](https://agama.fi).
+Documentation site for the [Agama Protocol](https://agama.finance).
 
 Live: **https://docs.agama.finance**
 

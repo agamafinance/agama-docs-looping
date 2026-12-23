@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Agama Documentation',
     description:
-      'Deposit USDC, mint agUSD, and stake for sagUSD: yield backed by real-world private credit and bonds.',
+      'Deposit USDC, hold agUSD: private credit yield on Stellar, in the price of one token.',
     type: 'website',
   },
 };

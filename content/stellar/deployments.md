@@ -17,7 +17,7 @@ Deployed on 23 December 2026. **Deposits are closed**: the vault's cap is 0 and 
 | Account | Address |
 |---|---|
 | Owner, 2 of 3 | [`GCXRDJDDPVYOW5ESTJJRWS42STBNRKDXJYUVWNLJIGECBWHL7PKNCSVC`](https://stellar.expert/explorer/public/account/GCXRDJDDPVYOW5ESTJJRWS42STBNRKDXJYUVWNLJIGECBWHL7PKNCSVC) |
-| Settler, 2 of 3 | [`GBCNH5PUGJEGJ4DZU6PA55AONPS3YHYPQ5W6O5GBEXGWXON74GHNUVGE`](https://stellar.expert/explorer/public/account/GBCNH5PUGJEGJ4DZU6PA55AONPS3YHYPQ5W6O5GBEXGWXON74GHNUVGE) |
+| Settler, 2 of 3, same three signers | [`GBCNH5PUGJEGJ4DZU6PA55AONPS3YHYPQ5W6O5GBEXGWXON74GHNUVGE`](https://stellar.expert/explorer/public/account/GBCNH5PUGJEGJ4DZU6PA55AONPS3YHYPQ5W6O5GBEXGWXON74GHNUVGE) |
 | Treasury Safe on Ethereum, 2 of 3 | [`0x576aFC46A2eACfE0D58Cb9C90269Df5aC702564D`](https://etherscan.io/address/0x576aFC46A2eACfE0D58Cb9C90269Df5aC702564D) |
 
 ### What was run there, with the team's own USDC
@@ -30,10 +30,10 @@ Deployed on 23 December 2026. **Deposits are closed**: the vault's cap is 0 and 
 | Swap through the Soroswap router | [80cce995](https://stellar.expert/explorer/public/tx/80cce995bfa920d99a364d0350c5f9b89cfa68ab98486b0c8c25d902a92f06ba) |
 | Withdrawal request of 10 agUSD | [4167761f](https://stellar.expert/explorer/public/tx/4167761f5bbd4607b37e0ded589501e2113a7f943f9ec32c927a09f9aeeb75e8) |
 | Settlement, signed 2 of 3 | [585cd9e6](https://stellar.expert/explorer/public/tx/585cd9e60f764d41581631acc9abe2b3d229d74c26cc6bc9942c6914d074614e) |
-| USDC paid out | [4167761f](https://stellar.expert/explorer/public/tx/4167761f5bbd4607b37e0ded589501e2113a7f943f9ec32c927a09f9aeeb75e8) |
+| USDC paid out | [56da3488](https://stellar.expert/explorer/public/tx/56da34884ae4e95b5d15187f321aadd79c7bf4ac81199fac3bca0751ff9fa17c) |
 | Deposits closed | [21ebfc9c](https://stellar.expert/explorer/public/tx/21ebfc9c6a8e003649d4ffb31f3eb9395da0c8c12437b534296aaa7d9e68cd72) |
 
-The pool holds about 50 USDC and 50 agUSD. It is there to show the route works, not to trade: a few dollars move its price by several percent.
+The pool holds about 50 USDC and 50 agUSD. It is there to show the route works, not to trade: 5 USDC would move its price by about 20%.
 
 A monitoring service checks the contracts, their owners and the vault's balance every 15 minutes. The keeper starts on mainnet with the credit partner.
 

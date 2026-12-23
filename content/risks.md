@@ -10,7 +10,7 @@ You can lose part or all of what you deposit. These are the main ways.
 
 **Smart contracts.** They have not been audited. A bug could cost everything in the vault.
 
-**People and keys.** The owner multisig can change the settings. On mainnet its three keys are today software keys held by the team. Before deposits open, they move to hardware wallets held by three different people.
+**People and keys.** The owner multisig can change the settings. On mainnet its three keys are today software keys on one team computer, so whoever controls it controls them all. Before deposits open, they move to hardware wallets held by three different people.
 
 **Dependencies.** Circle for USDC and CCTP, the partner fund and its published value, AUSD and its pool with USDC, Ethereum and Stellar. A failure of one can delay withdrawals or cause a loss.
 

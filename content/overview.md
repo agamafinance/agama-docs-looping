@@ -8,7 +8,7 @@ Deposit USDC, hold **agUSD**. agUSD is the share of a vault: its price moves wit
 
 | | |
 |---|---|
-| Stellar mainnet | Deployed on 23 December 2026 under a 2-of-3 multisig. **Deposits are open up to 1,000 USDC for the whole vault.** It is not audited yet and our credit partner is not in production. |
+| Stellar mainnet | Deployed on 23 December 2026 under a 2-of-3 multisig. **Deposits are open up to 5,000 USDC for the whole vault.** It is not audited yet and our credit partner is not in production. |
 | Stellar testnet | The full system runs, with its keeper and watchdog. On testnet we play the partner's side of the fund. |
 | Audit | Not audited yet. See [Audit Status](/security/audit). |
 | App | [app.agama.finance/stellar](https://app.agama.finance/stellar) |
@@ -45,6 +45,6 @@ On mainnet the vault started with the team's own USDC. About 15 of it went throu
 | Watchdog | recompute that value on another machine, stop the system | move money |
 | Settler. On mainnet, a second 2-of-3 account with the same three signers as the owner. On testnet, the watchdog | settle the proposed value | settle another number |
 
-For now, the mainnet signing keys are software keys, weaker than hardware wallets. They move to hardware wallets before the cap is raised.
+The mainnet signers are three hardware wallets since 26 December 2026.
 
 Next: [How It Works](/how-it-works).

@@ -45,6 +45,6 @@ On mainnet the vault started with the team's own USDC. About 15 of it went throu
 | Watchdog | recompute that value on another machine, stop the system | move money |
 | Settler. On mainnet, a second 2-of-3 account with the same three signers as the owner. On testnet, the watchdog | settle the proposed value | settle another number |
 
-For now, the three mainnet signing keys are software keys on one team computer. They move to hardware wallets held by three people before the cap is raised.
+For now, the mainnet signing keys are software keys, weaker than hardware wallets. They move to hardware wallets before the cap is raised.
 
 Next: [How It Works](/how-it-works).

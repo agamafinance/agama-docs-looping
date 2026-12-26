@@ -10,7 +10,7 @@ A wrong price is how a vault like this one gets robbed: enter too low, or leave 
 4. **The keeper proposes** the value of the vault. The vault refuses it when it is more than 0.5% from its own calculation.
 5. **The watchdog recomputes** it. Within 0.1%, it is settled. If not, nothing is settled and an alert goes out.
 
-On mainnet, while the credit fund is not in production, both machines also check the CETES price on chain against Etherfuse's own and stop past 1% of difference. The contract itself refuses a value more than 0.5% from its own. Changing a setting still takes two signatures out of three; for now those three keys are on one team computer.
+On mainnet, while the credit fund is not in production, both machines also check the CETES price on chain against Etherfuse's own and stop past 1% of difference. The contract itself refuses a value more than 0.5% from its own. Changing a setting still takes two signatures out of three.
 
 ## When something breaks
 

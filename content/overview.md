@@ -8,13 +8,13 @@ Deposit USDC, hold **agUSD**. agUSD is the share of a vault: its price moves wit
 
 | | |
 |---|---|
-| Stellar mainnet | Deployed on 23 December 2026 under a 2-of-3 multisig. **Deposits are closed** until the audit is done and our credit partner is in production. |
+| Stellar mainnet | Deployed on 23 December 2026 under a 2-of-3 multisig. **Deposits are open up to 1,000 USDC for the whole vault.** It is not audited yet and our credit partner is not in production. |
 | Stellar testnet | The full system runs, with its keeper and watchdog. On testnet we play the partner's side of the fund. |
 | Audit | Not audited yet. See [Audit Status](/security/audit). |
 | App | [app.agama.finance/stellar](https://app.agama.finance/stellar) |
 | Code | [agamafinance/agama-stellar-vaults](https://github.com/agamafinance/agama-stellar-vaults) |
 
-On mainnet the vault holds only the team's own USDC. About 15 of it went through the Etherfuse adapter on 26 December 2026, as a first allocation; the rest waits for the private credit fund.
+On mainnet the vault started with the team's own USDC. About 15 of it went through the Etherfuse adapter on 26 December 2026, as a first allocation; the rest waits for the private credit fund.
 
 ## The parts
 
@@ -45,6 +45,6 @@ On mainnet the vault holds only the team's own USDC. About 15 of it went through
 | Watchdog | recompute that value on another machine, stop the system | move money |
 | Settler. On mainnet, a second 2-of-3 account with the same three signers as the owner. On testnet, the watchdog | settle the proposed value | settle another number |
 
-During the closed launch, the three mainnet signing keys are software keys on one team computer. They move to hardware wallets held by three people before deposits open.
+For now, the three mainnet signing keys are software keys on one team computer. They move to hardware wallets held by three people before the cap is raised.
 
 Next: [How It Works](/how-it-works).

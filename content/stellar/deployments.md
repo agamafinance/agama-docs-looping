@@ -2,7 +2,7 @@
 
 ## Stellar mainnet
 
-Deployed on 23 December 2026. **Deposits are closed**: the vault's cap is 0 and only the multisig can raise it.
+Deployed on 23 December 2026. **Deposits are open since 26 December 2026, up to 1,000 USDC for the whole vault.** Only the multisig can change that cap. Requests are settled by hand by two signers, with no guaranteed delay.
 
 | Contract | Standard | Address |
 |---|---|---|
@@ -37,6 +37,12 @@ Deployed on 23 December 2026. **Deposits are closed**: the vault's cap is 0 and 
 | CETES delivered to the adapter | [b43c1b86](https://stellar.expert/explorer/public/tx/b43c1b868592eb254e882d91651b4944bda072e5cbfe9e583068463c6dd2c500) |
 | A quarter sold back, USDC delivered | [3c4c48b8](https://stellar.expert/explorer/public/tx/3c4c48b867f86ac8ecf29392b802de0a0a183e8f5ee6b03753b35309031ee1dc) |
 | USDC returned to the vault | [389f5ca4](https://stellar.expert/explorer/public/tx/389f5ca44fa3730ad08d765eb308c5b5b3a08eb56ca5c8543e87cf3ce0a93ac6) |
+| Deposit cap raised to 1,000 USDC, signed 2 of 3 | [465410d3](https://stellar.expert/explorer/public/tx/465410d31f8307cef4733c70267cbea9dfead5b808587ff66f188927302f94ba) |
+| Deposit request of 5 USDC | [af8dfec6](https://stellar.expert/explorer/public/tx/af8dfec6774f0dc382a3b78ef825184e07974c01f8c5a7b0d1a2ea518d2a7057) |
+| Its settlement, signed 2 of 3 | [0fa833e3](https://stellar.expert/explorer/public/tx/0fa833e35787a7abe2537cfde0452eb45fd747a644b85c34397b134d217f03be) |
+| Withdrawal request of 2 agUSD | [f95831cd](https://stellar.expert/explorer/public/tx/f95831cd410f7f3b1be23b9892b9a4353f06f7e6c0c2c6d2ae376bb65c006743) |
+| Its settlement, signed 2 of 3 | [ffeef763](https://stellar.expert/explorer/public/tx/ffeef763b0ff3c5877321cead4b2b0250359123e0ef52e3791a9c872efeeac15) |
+| USDC paid out | [a3d896bb](https://stellar.expert/explorer/public/tx/a3d896bb1a1950d07c79998521e48ccf0970a6670443df5f3bbe5e782cb9eec0) |
 
 The pool holds about 50 USDC and 50 agUSD. It is there to show the route works, not to trade: 5 USDC would move its price by about 20%.
 

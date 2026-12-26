@@ -1,6 +1,6 @@
 # Audit Status
 
-**The contracts have not been audited.** Until they are, deposits on mainnet are capped at 1,000 USDC for the whole vault. Do not deposit more than you can afford to lose.
+**The contracts have not been audited.** Until they are, deposits on mainnet are capped at 5,000 USDC for the whole vault. Do not deposit more than you can afford to lose.
 
 | | |
 |---|---|

@@ -45,6 +45,6 @@ On mainnet the vault started with the team's own USDC. About 15 of it went throu
 | Watchdog | recompute that value on another machine, stop the system | move money |
 | Settler. On mainnet, a second 2-of-3 account with the same three signers as the owner. On testnet, the watchdog | settle the proposed value | settle another number |
 
-The mainnet signers are three hardware wallets since 26 December 2026.
+The mainnet signers are three hardware wallets, held by three people, since 26 December 2026.
 
 Next: [How It Works](/how-it-works).

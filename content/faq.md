@@ -6,7 +6,7 @@
 
 **Is agUSD worth one dollar?** No. It is a share of the vault, and its price moves with the assets. It started at 1 USDC.
 
-**What is the APY?** The vault publishes none. On mainnet nothing is invested yet, so it earns nothing.
+**What is the APY?** The vault publishes none. On mainnet only about 15 USDC of the team's own money is invested, in Etherfuse CETES.
 
 **Who is the credit partner?** We will name them when they are ready to be announced.
 

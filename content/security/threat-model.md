@@ -7,7 +7,7 @@ The full STRIDE analysis, with the code and the test behind each point, is in th
 | Key | The worst it can do |
 |---|---|
 | Keeper | Propose a wrong value, which the vault's limits or the watchdog refuse. It can freeze requests and delay settlements meanwhile |
-| Settler | Settle a value the keeper proposed, within the vault's limits, choose who is paid first, or settle nothing. On mainnet this takes two signers |
+| Settler | Settle a value the keeper proposed, within the vault's limits, choose who is paid first, or settle nothing. |
 | Price reporter | Publish a price within the oracle's limits. A rise does not count until the watchdog confirms it |
 | Guardian | Stop the system. It cannot resume it or move money |
 | Curator, operator | Move money between the vault and its investments, within the caps and the loss budget. The destination on Ethereum is fixed |

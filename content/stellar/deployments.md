@@ -2,7 +2,7 @@
 
 ## Stellar mainnet
 
-Deployed on 23 December 2026. **Deposits are open since 26 December 2026, up to 1,000 USDC for the whole vault.** Only the multisig can change that cap. Requests are settled by hand by two signers, with no guaranteed delay.
+Deployed on 23 December 2026. **Deposits are open since 26 December 2026, up to 1,000 USDC for the whole vault.** Only the multisig can change that cap. Requests are settled automatically, usually within half an hour, with no guaranteed delay.
 
 | Contract | Standard | Address |
 |---|---|---|
@@ -17,7 +17,8 @@ Deployed on 23 December 2026. **Deposits are open since 26 December 2026, up to 
 | Account | Address |
 |---|---|
 | Owner, 2 of 3 | [`GCXRDJDDPVYOW5ESTJJRWS42STBNRKDXJYUVWNLJIGECBWHL7PKNCSVC`](https://stellar.expert/explorer/public/account/GCXRDJDDPVYOW5ESTJJRWS42STBNRKDXJYUVWNLJIGECBWHL7PKNCSVC) |
-| Settler, 2 of 3, same three signers | [`GBCNH5PUGJEGJ4DZU6PA55AONPS3YHYPQ5W6O5GBEXGWXON74GHNUVGE`](https://stellar.expert/explorer/public/account/GBCNH5PUGJEGJ4DZU6PA55AONPS3YHYPQ5W6O5GBEXGWXON74GHNUVGE) |
+| Settler, one key on its own server | [`GDQG5ZTTOHRBUT7U53A63AJL5QOGEVVNKR2NDAZSQ46AL7MVCNBAWE3C`](https://stellar.expert/explorer/public/account/GDQG5ZTTOHRBUT7U53A63AJL5QOGEVVNKR2NDAZSQ46AL7MVCNBAWE3C) |
+| Settler until 26 December 2026, 2 of 3 | [`GBCNH5PUGJEGJ4DZU6PA55AONPS3YHYPQ5W6O5GBEXGWXON74GHNUVGE`](https://stellar.expert/explorer/public/account/GBCNH5PUGJEGJ4DZU6PA55AONPS3YHYPQ5W6O5GBEXGWXON74GHNUVGE) |
 | Treasury Safe on Ethereum, 2 of 3 | [`0x576aFC46A2eACfE0D58Cb9C90269Df5aC702564D`](https://etherscan.io/address/0x576aFC46A2eACfE0D58Cb9C90269Df5aC702564D) |
 
 ### What was run there, with the team's own USDC
@@ -46,7 +47,7 @@ Deployed on 23 December 2026. **Deposits are open since 26 December 2026, up to 
 
 The pool holds about 50 USDC and 50 agUSD. It is there to show the route works, not to trade: 5 USDC would move its price by about 20%.
 
-A monitoring service checks the contracts, their owners and the vault's balance every 15 minutes. The keeper starts on mainnet with the credit partner.
+A monitoring service checks the contracts, their owners and the vault's balance every 15 minutes. Two servers settle the requests, one key each: the first proposes the vault's value, the second computes it again and settles it.
 
 ## Stellar testnet
 

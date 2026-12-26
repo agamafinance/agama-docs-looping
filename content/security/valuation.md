@@ -10,7 +10,7 @@ A wrong price is how a vault like this one gets robbed: enter too low, or leave 
 4. **The keeper proposes** the value of the vault. The vault refuses it when it is more than 0.5% from its own calculation.
 5. **The watchdog recomputes** it. Within 0.1%, it is settled. If not, nothing is settled and an alert goes out.
 
-Once mainnet is open, step 5 ends with two people signing, out of three. During the closed launch the three keys are on one team computer. The signing tool refuses any transaction that is not the settlement of the value proposed on chain.
+On mainnet there is no keeper yet: the team proposes the value and step 5 ends with two signatures out of three. For now the three keys are on one team computer. The signing tool refuses any transaction that is not the settlement of the value proposed on chain.
 
 ## When something breaks
 

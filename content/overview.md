@@ -14,7 +14,7 @@ Deposit USDC, hold **agUSD**. agUSD is the share of a vault: its price moves wit
 | App | [app.agama.finance/stellar](https://app.agama.finance/stellar) |
 | Code | [agamafinance/agama-stellar-vaults](https://github.com/agamafinance/agama-stellar-vaults) |
 
-Nothing is invested on mainnet today. The vault there holds only the team's own USDC and earns nothing.
+On mainnet the vault holds only the team's own USDC. About 15 of it went through the Etherfuse adapter on 26 December 2026, as a first allocation; the rest waits for the private credit fund.
 
 ## The parts
 
@@ -26,13 +26,13 @@ Nothing is invested on mainnet today. The vault there holds only the team's own 
                Allocation Engine                          |
                  |            |                           |
         credit adapter   Etherfuse adapter                |
-                 |            (0% cap)                    |
+                 |            (15% cap)                   |
                  +------- USDC through Circle CCTP -----> +--> credit fund
 ```
 
 1. **The vault** takes USDC, issues agUSD and settles deposits and withdrawals. It implements SEP-56 and the full SEP-41 token interface.
 2. **The Allocation Engine** decides how much each investment may take. It enforces a cap per adapter, per originator and per jurisdiction, and refuses a move that breaks one.
-3. **The adapters** connect the vault to an investment. One reaches a private credit fund on Ethereum. The other holds Etherfuse Stablebonds on Stellar, and is capped at 0% at launch.
+3. **The adapters** connect the vault to an investment. One reaches a private credit fund on Ethereum. The other holds Etherfuse Stablebonds on Stellar, and is capped at 15% on mainnet.
 4. **The oracle** publishes the price of each investment on Stellar through the SEP-40 interface.
 5. **The Safe** on Ethereum holds the fund shares. A bot can only make the few calls the Safe's rules allow, within daily limits.
 

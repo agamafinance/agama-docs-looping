@@ -36,7 +36,7 @@ A proposal is refused when it is more than 0.5% away from `live_valuation()`, or
 Each one reports `total_value()` and `available()`, and takes or returns USDC for the Engine only.
 
 - **Private credit.** Sends USDC to our Safe through CCTP, records the fund shares bought, and takes the proceeds of a sale straight from CCTP. What purchases and sales may lose is bounded by a weekly budget.
-- **Etherfuse.** Holds Stablebonds on Stellar. Its cap is 0% at launch.
+- **Etherfuse.** Holds Stablebonds on Stellar. Its cap is 15% on mainnet, 0% on testnet.
 
 ## Oracle
 

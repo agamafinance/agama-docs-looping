@@ -10,7 +10,7 @@ Deployed on 23 December 2026. **Deposits are closed**: the vault's cap is 0 and 
 | Allocation Engine |  | [`CBDJUOSMMHXS3XK4SXNGVHF6V3FKITLAHWWDRVXKQM4ALFBYYK4HP2EG`](https://stellar.expert/explorer/public/contract/CBDJUOSMMHXS3XK4SXNGVHF6V3FKITLAHWWDRVXKQM4ALFBYYK4HP2EG) |
 | Oracle | SEP-40 | [`CBZEYENET5OUY2UV4EYGFNDTKUG2BPAWC25EYKDGYOSAIZE4O7GNC2M7`](https://stellar.expert/explorer/public/contract/CBZEYENET5OUY2UV4EYGFNDTKUG2BPAWC25EYKDGYOSAIZE4O7GNC2M7) |
 | Private credit adapter |  | [`CAJDX4B5NR33A73RR5EJCWUX2CFLREJ7ECFZ7RQLOYSHGQK6UFBUYUI3`](https://stellar.expert/explorer/public/contract/CAJDX4B5NR33A73RR5EJCWUX2CFLREJ7ECFZ7RQLOYSHGQK6UFBUYUI3) |
-| Etherfuse adapter, 0% cap |  | [`CBYPWEOTDLFLZNNOMYCRH2DWSGGLX3H2Z52C7O2PWFUWH7MWL4UIXKRN`](https://stellar.expert/explorer/public/contract/CBYPWEOTDLFLZNNOMYCRH2DWSGGLX3H2Z52C7O2PWFUWH7MWL4UIXKRN) |
+| Etherfuse adapter, 15% cap |  | [`CBYPWEOTDLFLZNNOMYCRH2DWSGGLX3H2Z52C7O2PWFUWH7MWL4UIXKRN`](https://stellar.expert/explorer/public/contract/CBYPWEOTDLFLZNNOMYCRH2DWSGGLX3H2Z52C7O2PWFUWH7MWL4UIXKRN) |
 | agUSD/USDC pool | Soroswap | [`CDHHJIN2QU6IH2HJ5UFJ7L2663DXNUZ63Z3EQZIE3ULTIS6PGEVIJRKA`](https://stellar.expert/explorer/public/contract/CDHHJIN2QU6IH2HJ5UFJ7L2663DXNUZ63Z3EQZIE3ULTIS6PGEVIJRKA) |
 | USDC | Circle | [`CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75`](https://stellar.expert/explorer/public/contract/CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75) |
 
@@ -32,6 +32,11 @@ Deployed on 23 December 2026. **Deposits are closed**: the vault's cap is 0 and 
 | Settlement, signed 2 of 3 | [585cd9e6](https://stellar.expert/explorer/public/tx/585cd9e60f764d41581631acc9abe2b3d229d74c26cc6bc9942c6914d074614e) |
 | USDC paid out | [56da3488](https://stellar.expert/explorer/public/tx/56da34884ae4e95b5d15187f321aadd79c7bf4ac81199fac3bca0751ff9fa17c) |
 | Deposits closed | [21ebfc9c](https://stellar.expert/explorer/public/tx/21ebfc9c6a8e003649d4ffb31f3eb9395da0c8c12437b534296aaa7d9e68cd72) |
+| CETES price opened, cap raised to 15%, signed 2 of 3 | [a66b93f9](https://stellar.expert/explorer/public/tx/a66b93f9da68d5e061f6d6e84a708b10329e2f1ce851208d20352db3b6ff37fb) |
+| 20 USDC allocated to the Etherfuse adapter | [08d138c0](https://stellar.expert/explorer/public/tx/08d138c0ffbe56420ad1b9283dd504a70eb45d3c9db95ab7ea244006d07d6fd1) |
+| CETES delivered to the adapter | [b43c1b86](https://stellar.expert/explorer/public/tx/b43c1b868592eb254e882d91651b4944bda072e5cbfe9e583068463c6dd2c500) |
+| A quarter sold back, USDC delivered | [3c4c48b8](https://stellar.expert/explorer/public/tx/3c4c48b867f86ac8ecf29392b802de0a0a183e8f5ee6b03753b35309031ee1dc) |
+| USDC returned to the vault | [389f5ca4](https://stellar.expert/explorer/public/tx/389f5ca44fa3730ad08d765eb308c5b5b3a08eb56ca5c8543e87cf3ce0a93ac6) |
 
 The pool holds about 50 USDC and 50 agUSD. It is there to show the route works, not to trade: 5 USDC would move its price by about 20%.
 

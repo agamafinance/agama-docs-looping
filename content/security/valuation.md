@@ -1,6 +1,6 @@
 # Prices and Valuation
 
-A wrong price is how a vault like this one gets robbed: enter too low, or leave too high. Setting one takes two machines, and on mainnet two signatures as well.
+A wrong price is how a vault like this one gets robbed: enter too low, or leave too high. Setting one takes two machines.
 
 ## The path of a price
 
@@ -10,7 +10,7 @@ A wrong price is how a vault like this one gets robbed: enter too low, or leave 
 4. **The keeper proposes** the value of the vault. The vault refuses it when it is more than 0.5% from its own calculation.
 5. **The watchdog recomputes** it. Within 0.1%, it is settled. If not, nothing is settled and an alert goes out.
 
-On mainnet there is no keeper yet: the team proposes the value and step 5 ends with two signatures out of three. For now the three keys are on one team computer. The signing tool refuses any transaction that is not the settlement of the value proposed on chain.
+On mainnet, while the credit fund is not in production, both machines also check the CETES price on chain against Etherfuse's own and stop past 1% of difference. The contract itself refuses a value more than 0.5% from its own. Changing a setting still takes two signatures out of three; for now those three keys are on one team computer.
 
 ## When something breaks
 

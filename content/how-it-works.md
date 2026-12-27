@@ -24,12 +24,12 @@ It works the same way, with agUSD in and USDC out. The vault pays from the USDC 
 
 ## How long it takes
 
-| | Testnet | Mainnet, once open |
+| | Testnet | Mainnet, until the credit fund is in production |
 |---|---|---|
-| Settlement | about 1 hour | when the fund publishes its price, about once a week |
-| Who settles | the watchdog, automatically | two of three signers, after the watchdog's check |
+| Settlement | about 1 hour | usually within half an hour |
+| Who settles | the watchdog, automatically | a second server, automatically, after computing the value again |
 
-On mainnet, withdrawals whose USDC is already back can be settled in between.
+Once the credit fund is in production, settlements will follow its price, about once a week.
 
 ## Where the yield comes from
 
